@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-omnia-dark antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-omnia-orange text-white font-semibold rounded-lg
+           hover:bg-orange-600 transition-all duration-300
+           shadow-lg hover:shadow-xl active:scale-95
+           focus:outline-none focus:ring-2 focus:ring-omnia-orange focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-omnia-orange border-2 border-omnia-orange
+           font-semibold rounded-lg hover:bg-omnia-orange hover:text-white
+           transition-all duration-300
+           focus:outline-none focus:ring-2 focus:ring-omnia-orange focus:ring-offset-2;
+  }
+
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-shadow duration-300;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg
+           focus:outline-none focus:ring-2 focus:ring-omnia-orange focus:border-transparent
+           transition-all duration-200;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-omnia-orange to-omnia-red bg-clip-text text-transparent;
+  }
+
+  .bg-gradient-omnia {
+    @apply bg-gradient-to-br from-omnia-orange via-omnia-red to-omnia-blue;
+  }
+}
